@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ludopik · Todos tus juegos, una sola app</title>
+<meta name="description" content="Ludopik junta Steam, Epic, Xbox y diez tiendas más en una biblioteca rápida. Gratis para Windows.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chivo+Mono:wght@400;500&family=Host+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ludopik · Todos tus juegos, una sola app">
+<meta property="og:description" content="Gratis para Windows: tus juegos de Steam, Epic, Xbox y diez tiendas más en una biblioteca rápida.">
+<link rel="stylesheet" href="landing.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="lg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d3e893"/><stop offset="1" stop-color="#b2cf62"/></linearGradient>
+    <mask id="pad"><path fill="#fff" d="M352 330H672C786 330 846 398 868 506L910 704C928 790 846 836 784 790L688 716H336L240 790C178 836 96 790 114 704L156 506C178 398 238 330 352 330Z"/><rect fill="#000" x="314" y="436" width="56" height="176" rx="14"/><rect fill="#000" x="254" y="496" width="176" height="56" rx="14"/><circle fill="#000" cx="704" cy="468" r="38"/><circle fill="#000" cx="638" cy="580" r="38"/></mask>
+    <symbol id="logo" viewBox="0 0 1024 1024"><rect x="48" y="48" width="928" height="928" rx="216" fill="url(#lg)"/><rect width="1024" height="1024" fill="#141a07" mask="url(#pad)"/></symbol>
+  </defs>
+</svg>
+<div class="rails" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Ludopik, inicio"><svg><use href="#logo"/></svg>Ludopik</a>
+    <nav class="nav-links" aria-label="Secciones">
+      <a href="#biblioteca">Biblioteca</a>
+      <a href="#funciones">Funciones</a>
+      <a href="#liviana">Rendimiento</a>
+      <a href="#privacidad">Privacidad</a>
+      <a href="#preguntas">Preguntas</a>
+    </nav>
+    <div class="nav-right">
+      <a class="nav-ver" href="https://github.com/valenpae/ludopik-releases/releases"><span class="num" data-ver>1.15.0</span>Novedades</a>
+      <a class="btn btn-primary btn-sm dl" href="#descargar"><i data-lucide="download"></i>Descargar gratis</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <!-- PORTADA -->
+  <section class="hero" aria-labelledby="h1">
+    <div class="hero-canvas" id="hero3d" aria-hidden="true"></div>
+    <div class="cover-tip" id="coverTip"></div>
+    <div class="wrap">
+      <div class="hero-copy">
+        <a class="announce" href="https://github.com/valenpae/ludopik-releases/releases"><span class="pulse"></span><span class="ann-long">Nueva <span class="num">1.15</span>: tus packs de Minecraft ya no tocan tus ajustes</span><span class="ann-short">Nueva <span class="num">1.15</span>: mejor Minecraft</span><i data-lucide="arrow-right"></i></a>
+        <h1 class="h1" id="h1"><span class="lead">Todos tus juegos, una sola&nbsp;app.</span> <span class="h1-long">Ludopik junta Steam, Epic, Xbox y diez tiendas más, y limpia lo que sobra sin tocar lo que importa.</span><span class="h1-short">Steam, Epic, Xbox y diez tiendas más, sin abrir ningún launcher.</span></h1>
+        <div class="hero-cta">
+          <a class="btn btn-primary dl" href="#descargar"><i data-lucide="download"></i><span class="btn-label"><span class="l1">Descargar gratis para Windows</span><span class="l2" aria-hidden="true">Son solo <span class="num">4 MB</span></span></span></a>
+          <a class="btn btn-ghost" href="#biblioteca">Ver cómo funciona</a>
+        </div>
+        <ul class="hero-meta">
+          <li><i data-lucide="badge-check"></i>Gratis, sin publicidad</li>
+          <li><i data-lucide="user-x"></i>Sin cuenta</li>
+          <li><i data-lucide="monitor"></i>Windows <span class="num">10</span> y <span class="num">11</span> · <span class="num">4 MB</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="stores">
+    <div class="wrap">
+      <p class="stores-label">Lee lo instalado sin abrir ningún launcher</p>
+      <ul class="store-list" id="storeList"></ul>
+    </div>
+  </div>
+
+  <!-- BIBLIOTECA -->
+  <section class="section" id="biblioteca" aria-labelledby="h-lib">
+    <div class="wrap">
+      <p class="kicker"><i data-lucide="library"></i>Biblioteca</p>
+      <h2 class="h2" id="h-lib"><span class="lead">Una biblioteca que se arma sola.</span> Ludopik lee lo que ya está en tu disco: no hay que importar nada ni iniciar sesión. Probala acá abajo.</h2>
+
+      <div class="app" id="app">
+        <div class="titlebar"><svg class="logo"><use href="#logo"/></svg>Ludopik<div class="winbtns"><span><i data-lucide="minus"></i></span><span><i data-lucide="square"></i></span><span><i data-lucide="x"></i></span></div></div>
+        <div class="app-body">
+          <aside class="side" aria-label="Menú de la app">
+            <div class="side-item on"><i data-lucide="library"></i>Biblioteca<span class="num">24</span></div>
+            <div class="side-item"><i data-lucide="history"></i>Seguir jugando</div>
+            <div class="side-item"><i data-lucide="refresh-cw"></i>Actualizaciones<span class="num">3</span></div>
+            <div class="side-group">Tienda</div>
+            <div class="side-item"><i data-lucide="tag"></i>Ofertas</div>
+            <div class="side-item"><i data-lucide="heart"></i>Deseados<span class="num">134</span></div>
+            <div class="side-item"><i data-lucide="cloud"></i>Jugar en la nube</div>
+            <div class="side-group">Espacio</div>
+            <div class="side-item"><i data-lucide="eraser"></i>Restos y cachés</div>
+            <div class="side-item"><i data-lucide="hard-drive"></i>Analizar disco</div>
+          </aside>
+          <div class="main">
+            <div class="main-head">
+              <h3 class="main-title">Biblioteca</h3>
+              <span class="num" id="libTotal"></span>
+              <label class="search" id="searchBox">
+                <i data-lucide="search"></i>
+                <span class="sr">Buscar en la biblioteca</span>
+                <input id="q" type="text" autocomplete="off" placeholder="Buscar por nombre o etiqueta">
+                <span class="kbd">Ctrl K</span>
+              </label>
+            </div>
+            <div class="toolbar" role="toolbar" aria-label="Filtros">
+              <div id="chips" style="display:flex;gap:8px"></div>
+              <button class="sort" id="sort" aria-label="Cambiar orden"><i data-lucide="arrow-down-up"></i><span id="sortLabel">Último uso</span></button>
+              <span class="shown" id="shown"></span>
+            </div>
+            <div class="grid-wrap"><div class="covers" id="covers"></div></div>
+            <div class="toast" id="toast" role="status"><span id="toastTxt"></span><small id="toastSub"></small><div class="bar"><i id="toastBar"></i></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="under">
+        <div><b><i data-lucide="layers"></i>Trece tiendas y emuladores</b>Steam, Epic, Xbox y Game Pass, EA, Ubisoft, GOG, Battle.net, Riot, Rockstar, Amazon, Humble, itch.io y PS2.</div>
+        <div><b><i data-lucide="clock"></i>Tiempo jugado</b>Sale de los archivos de cada tienda, sin pedirte nada.</div>
+        <div><b><i data-lucide="play"></i>Jugar en un clic</b>Abre el juego directo, sin buscarlo en su launcher.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FUNCIONES -->
+  <section class="section" id="funciones" aria-labelledby="h-fun">
+    <div class="wrap">
+      <p class="kicker"><i data-lucide="sparkles"></i>Funciones</p>
+      <h2 class="h2" id="h-fun"><span class="lead">Lo que hacías con cinco launchers, en un lugar.</span> Limpiar, encontrar ofertas, ver qué ocupa el disco y mover juegos de un disco a otro.</h2>
+
+      <div class="bento">
+        <article class="tile w2" id="tileClean">
+          <h3 class="h3"><span class="lead">Limpiá sin miedo.</span> Lo dudoso viene apagado y el sistema, bloqueado.</h3>
+          <div class="stage bleed">
+            <div class="clean">
+              <div class="clean-head"><b>Restos encontrados</b><span>Tocá una fila para elegirla</span></div>
+              <ul class="rows" id="rows"></ul>
+              <div class="clean-foot" id="cleanFoot"></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="tile" id="tileDeals">
+          <h3 class="h3"><span class="lead">Ofertas en pesos,</span> con el dólar tarjeta calculado.</h3>
+          <div class="stage">
+            <div class="deals" id="deals"></div>
+            <div class="deal-nav"><div class="dots" id="dealDots"></div><span id="dealCount" class="num"></span><button id="dealNext" aria-label="Siguiente oferta">Siguiente<i data-lucide="arrow-right"></i></button></div>
+            <p class="mini-head">Más ofertas · precios de ejemplo</p>
+            <ul class="mini" id="dealMini"></ul>
+          </div>
+        </article>
+
+        <article class="tile" id="tileDisk">
+          <h3 class="h3"><span class="lead">Mirá qué ocupa el disco,</span> cuadradito por cuadradito.</h3>
+          <div class="stage">
+            <div class="disk">
+              <canvas id="diskCanvas" width="240" height="132" aria-label="Mapa del disco C: en cuadraditos"></canvas>
+              <div class="disk-sum"><span class="num" id="diskNum">47,2 GB</span><span id="diskLbl">se pueden liberar en C:</span></div>
+              <ul class="legend" id="legend"></ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="tile w2" id="tileMove">
+          <h3 class="h3"><span class="lead">Pasá juegos de Steam y Epic a otro disco.</span> <span class="t-drag">Arrastrás, y Ludopik le avisa a la tienda.</span><span class="t-touch">Tocás la flecha, y Ludopik le avisa a la tienda.</span></h3>
+          <div class="stage bleed">
+            <div class="move" id="move"></div>
+            <div class="move-foot" id="moveFoot"></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- BANDA INVERTIDA -->
+  <section class="band" id="liviana" aria-labelledby="h-liv">
+    <div class="wrap">
+      <p class="kicker"><i data-lucide="feather"></i>Rendimiento</p>
+      <h2 class="h2" id="h-liv"><span class="lead">Liviana de verdad.</span> Está hecha para no tener que abrir Steam ni Epic: arranca enseguida y, cuando la cerrás, no queda nada corriendo.</h2>
+      <div class="stats">
+        <div class="stat"><span class="num" data-count="4">4<small>MB</small></span><p>pesa el instalador entero</p></div>
+        <div class="stat"><span class="num" data-count="13">13</span><p>tiendas y emuladores leídos desde el disco</p></div>
+        <div class="stat"><span class="num">0</span><p>procesos cuando la cerrás, salvo el aviso diario si lo activás</p></div>
+        <div class="stat"><span class="num">0</span><p>cuentas obligatorias: conectar Steam o Epic es opcional</p></div>
+      </div>
+      <div class="launchers">
+        <div>
+          <h4>Para ver tus juegos con los launchers<small><span class="num">4</span> programas abiertos</small></h4>
+          <ul class="procs">
+            <li class="live"><i style="background:var(--steam)"></i>steam.exe y steamwebhelper.exe<span class="num">×7</span></li>
+            <li class="live"><i style="background:#9a9a9a"></i>EpicGamesLauncher.exe y EpicWebHelper.exe<span class="num">×4</span></li>
+            <li class="live"><i style="background:var(--xbox)"></i>XboxPcApp.exe y servicios de juego<span class="num">×3</span></li>
+            <li class="live"><i style="background:var(--ea)"></i>EADesktop.exe y EABackgroundService.exe<span class="num">×2</span></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Con Ludopik<small><span class="num">1</span> programa</small></h4>
+          <ul class="procs">
+            <li class="lp live"><i></i>ludopik.exe, mientras la usás<span class="num">×1</span></li>
+            <li><i></i>Aviso diario de ofertas, si lo activás: unos segundos por día<span class="num">0–1</span></li>
+            <li><i></i>Actualizaciones: se buscan al abrirla, no en segundo plano<span class="num">0</span></li>
+            <li><i></i>Cuando la cerrás<span class="num">0</span></li>
+          </ul>
+        </div>
+      </div>
+      <p class="band-note">Comparación ilustrativa: la cantidad de procesos de cada launcher cambia según la PC.</p>
+    </div>
+  </section>
+
+  <!-- PRIVACIDAD -->
+  <section class="section" id="privacidad" aria-labelledby="h-priv">
+    <div class="wrap split">
+      <div>
+        <p class="kicker"><i data-lucide="shield-check"></i>Privacidad</p>
+        <h2 class="h2" id="h-priv"><span class="lead">Todo queda en tu PC.</span> Sin cuenta, sin publicidad y sin rastreo. Vos elegís con quién habla la app.</h2>
+        <ul class="facts">
+          <li><i data-lucide="key-round"></i><div><b>Claves cifradas con tu usuario de Windows</b>Si conectás Steam o Epic, la sesión solo se abre en tu cuenta de esta PC.</div></li>
+          <li><i data-lucide="eye-off"></i><div><b>Sin servidor propio</b>Para traer portadas, fichas y precios consulta a Steam y a las otras tiendas por cada juego. Ludopik no junta nada tuyo.</div></li>
+          <li><i data-lucide="lock"></i><div><b>Zonas protegidas que nunca se tocan</b>Windows y tus programas quedan fuera de cualquier limpieza. Las partidas guardadas nunca vienen marcadas.</div></li>
+        </ul>
+      </div>
+      <div class="panel" id="sources">
+        <div class="panel-head"><b>Con quién habla la app</b><span id="srcCount"></span></div>
+        <div class="src-group">Opcionales</div>
+        <div id="srcOpt"></div>
+        <div class="src-group">Necesarias</div>
+        <div class="src"><div>Steam, Epic y tienda de Microsoft<small>Portadas, versiones y precios</small></div><span class="need"><i data-lucide="lock"></i>Siempre</span></div>
+        <div class="src"><div>Ludusavi<small>Dónde guarda cada juego sus partidas</small></div><span class="need"><i data-lucide="lock"></i>Siempre</span></div>
+        <div class="panel-foot"><i data-lucide="info"></i>Lo que apagás no se consulta nunca más.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PREGUNTAS -->
+  <section class="section" id="preguntas" aria-labelledby="h-faq">
+    <div class="wrap">
+      <p class="kicker"><i data-lucide="message-circle-question"></i>Preguntas</p>
+      <h2 class="h2" id="h-faq"><span class="lead">Antes de instalar.</span> Lo que más se pregunta, respondido sin letra chica.</h2>
+      <div class="qa">
+        <div><h3>¿Es gratis de verdad?</h3><p><b>Sí, entera.</b> No hay versión paga, ni publicidad, ni cuenta que crear. Es un proyecto personal que se comparte.</p></div>
+        <div><h3>¿Por qué Windows dice que protegió mi PC?</h3><p>Es el aviso de los programas sin firma paga. Tocá <b>Más información</b> y después <b>Ejecutar de todas formas</b>. Las actualizaciones sí vienen firmadas: si alguien las cambia, no se instalan.</p></div>
+        <div><h3>¿Puede borrar algo importante?</h3><p>Windows y tus programas están en <b>zonas protegidas</b> que nunca se proponen. Las partidas guardadas nunca vienen marcadas y podés respaldarlas antes. Todo borrado se confirma dos veces.</p></div>
+        <div><h3>¿Tengo que iniciar sesión en Steam o Epic?</h3><p>No. Lo instalado se lee del disco. Conectar las cuentas es opcional y suma la lista de deseados y las versiones nuevas de Epic.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CIERRE -->
+  <section class="final" id="descargar" aria-labelledby="h-fin">
+    <div class="pik3d" id="pik3d" aria-label="Pik, la mascota de Ludopik. Tocalo y te cuenta algo." role="img"></div>
+    <div class="bubble" id="bubble" aria-live="polite"></div>
+    <div class="wrap">
+      <div class="final-copy">
+        <h2 class="h2" id="h-fin"><span class="lead">Elegí tu próximo juego,</span> sin el lío de los launchers.</h2>
+        <div class="final-cta">
+          <a class="btn btn-primary btn-lg dl" data-pik href="https://github.com/valenpae/ludopik-releases/releases/latest" data-dl><i data-lucide="download"></i><span class="btn-label"><span class="l1">Descargar Ludopik</span><span class="l2" aria-hidden="true">Gratis y sin cuenta</span></span></a>
+          <div class="file"><i data-lucide="file-archive"></i><span><span class="num" data-file>Ludopik_1.15.0_x64-setup.exe</span><small><span class="num">4 MB</span> · Windows <span class="num">10</span> y <span class="num">11</span> · no pide administrador</small></span></div>
+        </div>
+        <ul class="assure">
+          <li><i data-lucide="check"></i><span>Gratis, sin cuenta y sin publicidad</span></li>
+          <li><i data-lucide="check"></i><span>Se actualiza sola, con actualizaciones firmadas</span></li>
+          <li class="note"><i data-lucide="info"></i><span>La primera vez Windows avisa: tocá <b>Más información</b> y <b>Ejecutar de todas formas</b></span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <span class="brand"><svg><use href="#logo"/></svg>Ludopik</span>
+    <span>Hecho en Argentina. No está afiliado a Valve, Epic, Microsoft ni a ninguna tienda.</span>
+    <nav aria-label="Pie"><a href="https://github.com/valenpae/ludopik-releases/releases">Novedades</a><a href="#preguntas">Preguntas</a><a href="https://github.com/valenpae/ludopik-releases">Descargas</a></nav>
+  </div>
+</footer>
+
+<script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }</script>
+<script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+<script src="landing.js"></script>
+<script type="module" src="hero3d.js"></script>
+</body>
+</html>
