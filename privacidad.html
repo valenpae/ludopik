@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacidad · Ludopik</title>
+<meta name="description" content="Qué guarda Ludopik, qué sale de tu PC y cómo borrarlo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chivo+Mono:wght@400;500&family=Host+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="stylesheet" href="landing.css">
+<style>
+  .legal { padding: 152px 0 112px; position: relative; z-index: 2; }
+  .legal .col { max-width: 720px; }
+  .legal h1 { margin-bottom: 16px; }
+  .legal .date { color: var(--text-3); font-size: 15px; }
+  .legal h2 { font-size: 22px; font-weight: 500; letter-spacing: -0.015em; margin: 56px 0 12px; }
+  .legal p, .legal li { color: var(--text-2); font-size: 17px; line-height: 1.6; text-wrap: pretty; }
+  .legal p + p, .legal ul + p { margin-top: 12px; }
+  .legal ul { margin: 12px 0 0 20px; display: grid; gap: 8px; }
+  .legal b { color: var(--text); font-weight: 500; }
+  .legal a { color: var(--text); text-decoration: underline; text-underline-offset: 3px; }
+  @media (max-width: 900px) { .legal { padding: 104px 0 72px; } .legal h2 { margin-top: 44px; } }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="lg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d3e893"/><stop offset="1" stop-color="#b2cf62"/></linearGradient>
+    <mask id="pad"><path fill="#fff" d="M352 330H672C786 330 846 398 868 506L910 704C928 790 846 836 784 790L688 716H336L240 790C178 836 96 790 114 704L156 506C178 398 238 330 352 330Z"/><rect fill="#000" x="314" y="436" width="56" height="176" rx="14"/><rect fill="#000" x="254" y="496" width="176" height="56" rx="14"/><circle fill="#000" cx="704" cy="468" r="38"/><circle fill="#000" cx="638" cy="580" r="38"/></mask>
+    <symbol id="logo" viewBox="0 0 1024 1024"><rect x="48" y="48" width="928" height="928" rx="216" fill="url(#lg)"/><rect width="1024" height="1024" fill="#141a07" mask="url(#pad)"/></symbol>
+  </defs>
+</svg>
+<div class="rails" aria-hidden="true"></div>
+<header class="nav solid">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="Ludopik, inicio"><svg><use href="#logo"/></svg>Ludopik</a>
+    <div class="nav-right"><a class="nav-links" href="./">Volver al inicio</a></div>
+  </div>
+</header>
+<main class="legal">
+  <div class="wrap"><div class="col">
+    <h1 class="h2"><span class="lead">Privacidad.</span> Qué guarda Ludopik, qué sale de tu PC y cómo borrarlo.</h1>
+    <p class="date">Vigente desde el 19 de diciembre de 2026</p>
+
+    <h2>Sin cuenta, todo queda en tu PC</h2>
+    <p>Tu biblioteca, tus horas, tus etiquetas y tus ajustes se guardan en tu PC. Ludopik no tiene publicidad ni mide cómo lo usás.</p>
+    <p>Si conectás Steam o Epic, la sesión se guarda cifrada con tu usuario de Windows y no se envía a Ludopik.</p>
+
+    <h2>Con quién se conecta la app</h2>
+    <p>Para traer portadas, precios, ofertas y versiones, la app consulta desde tu PC a Steam, Epic, Microsoft y otros servicios de juegos, y busca sus actualizaciones en GitHub. Como en cualquier conexión, esos servicios ven tu dirección IP y qué se consulta. La lista está en los ajustes de la app, donde podés apagar los opcionales.</p>
+
+    <h2>Cuenta de Ludopik y amigos</h2>
+    <p>La cuenta es opcional y todavía no está disponible. Cuando lo esté, va a funcionar así:</p>
+    <ul>
+      <li><b>Tu perfil:</b> se guardan tu @usuario, tu nombre, tu frase y las imágenes de juegos que elijas.</li>
+      <li><b>Lo que compartís:</b> en cada sección elegís Todos, Amigos o Solo yo. Se suben plataformas, juegos, horas, logros, listas, deseados y lo último que jugaste, solo si están en Todos o Amigos. Al empezar, todas están en Amigos.</li>
+      <li><b>Tus amistades:</b> se guardan tus amigos, solicitudes y bloqueos, porque sin eso no funciona.</li>
+      <li><b>Tu correo:</b> se usa solo para mandarte el código de entrada. El servidor guarda una huella que sirve para reconocerte, no la dirección. El mensaje enviado sí queda en la carpeta Enviados de la cuenta de Gmail de Ludopik.</li>
+      <li><b>Tu IP:</b> el servidor guarda por un tiempo corto una huella, para frenar abusos.</li>
+    </ul>
+    <p>No se suben archivos, rutas de tu PC, claves ni sesiones de tiendas. Tus datos no se venden ni se usan para publicidad.</p>
+
+    <h2>Servicios que usa la cuenta</h2>
+    <p>Los datos se guardan en Cloudflare y los códigos se mandan con Gmail. Cada uno procesa lo necesario para dar su servicio, según sus propias políticas.</p>
+
+    <h2>Permiso de Google</h2>
+    <p>Ludopik no te pide entrar con Google ni accede a tu cuenta de Google. El permiso «enviar correos» se usa solo en la cuenta de Gmail propia de Ludopik, para mandar los códigos. No permite leer correos.</p>
+    <p>El uso de la información que se recibe de las API de Google cumple la <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Datos del Usuario de los Servicios de las API de Google</a>, incluidos los requisitos de uso limitado.</p>
+
+    <h2>Cómo bajar o borrar tus datos</h2>
+    <p>Desde la app vas a poder bajar todo lo que guarda tu cuenta y borrarla. Al borrarla se eliminan en el momento tu perfil, lo que compartiste y tus amistades. Las copias de seguridad automáticas de Cloudflare pueden tardar hasta 30 días en vencer.</p>
+    <p>Para que se borren también los mensajes enviados con tus códigos, pedilo respondiendo a cualquiera de ellos.</p>
+
+    <h2>Esta página web</h2>
+    <p>La página está en GitHub y usa tipografías de Google. La portada también carga componentes desde jsDelivr y unpkg. Esos servicios ven tu dirección IP al abrirla.</p>
+
+    <h2>Cambios y consultas</h2>
+    <p>Si algo de esto cambia, se actualiza esta página y su fecha. Por dudas sobre tu cuenta, respondé al correo del que te llega el código.</p>
+  </div></div>
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <span class="brand"><svg><use href="#logo"/></svg>Ludopik</span>
+    <span>Hecho en Argentina. No está afiliado a Valve, Epic, Microsoft ni a ninguna tienda.</span>
+    <nav aria-label="Pie"><a href="./">Inicio</a><a href="https://github.com/valenpae/ludopik-releases">Descargas</a></nav>
+  </div>
+</footer>
+</body>
+</html>
